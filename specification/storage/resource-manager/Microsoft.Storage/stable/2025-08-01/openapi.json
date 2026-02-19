@@ -12185,6 +12185,10 @@
         "priorityReplication": {
           "$ref": "#/definitions/ObjectReplicationPolicyPropertiesPriorityReplication",
           "description": "Optional. The object replication policy priority replication feature options."
+        },
+        "tagsReplication": {
+          "$ref": "#/definitions/ObjectReplicationPolicyPropertiesTagsReplication",
+          "description": "Optional. The object replication policy tags replication feature options."
         }
       },
       "required": [
@@ -12211,6 +12215,17 @@
           "description": "Indicates whether object replication priority replication feature is enabled for the policy."
         }
       }
+    },
+    "ObjectReplicationPolicyPropertiesTagsReplication": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean",
+              "description": "Indicates whether object replication tags replication feature is enabled for the policy."
+            }
+          },
+          "description": "Optional. The object replication policy tags replication feature options."
+        }
     },
     "ObjectReplicationPolicyRule": {
       "type": "object",
