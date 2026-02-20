@@ -22,6 +22,9 @@
           "priorityReplication": {
             "enabled": true
           },
+          "tagsReplication": {
+            "enabled": true
+          },
           "policyId": "{objectReplicationPolicy-Id}",
           "rules": [
             {
