@@ -13,6 +13,9 @@
         "priorityReplication": {
           "enabled": true
         },
+        "tagsReplication": {
+          "enabled": true
+        },
         "rules": [
           {
             "destinationContainer": "dcont139",
@@ -50,6 +53,9 @@
             "enabled": true
           },
           "priorityReplication": {
+            "enabled": true
+          },
+          "tagsReplication": {
             "enabled": true
           },
           "policyId": "2a20bb73-5717-4635-985a-5d4cf777438f",
